@@ -1,0 +1,207 @@
+nav {
+    background-color: #3f2631;
+
+    color: #91818a; 
+    font-family: "Libertinus Mono", monospace;
+    font-weight: 400;
+    font-style: normal;
+
+
+}
+
+
+.nav-link {
+    color: #91818a;
+
+}
+
+.nav-link:hover {
+    color: #d3d3d3;
+
+}
+
+
+.nav-item {
+    padding: 2rem 2rem 2rem;
+
+}
+
+.navbar {
+    padding: 0 0 2rem;
+
+}
+
+#title {
+    background-color: #3f2631;
+   color: #91818a; 
+   padding: 0rem 4rem 4rem;
+
+}
+
+#summary {
+     background-color: #91818a;
+   color: #3f2631; 
+    padding: 4rem 4rem 4rem;
+
+
+
+}
+
+
+#experiencequalifications {
+    background-color: #3f2631;
+   color: #91818a; 
+   padding: 4rem 4rem 4rem;
+
+
+
+
+}
+
+
+#bodyofwork {
+    background-color: #91818a;
+   color: #3f2631; 
+    padding: 4rem 4rem 4rem;
+
+
+
+
+
+}
+
+
+#resume {
+   background-color: #3f2631;
+   color: #91818a; 
+   padding: 4rem 4rem 4rem;
+
+
+
+
+
+}
+
+
+.resumelink {
+    color: #685b63; 
+
+}
+
+.resumelink:hover {
+    color: #998591; 
+
+
+}
+
+#contact {
+    background-color: #91818a;
+   color: #3f2631; 
+    padding: 4rem 4rem 4rem;
+
+
+
+
+}
+
+
+
+
+.experienceheader {
+    color: #63595f;
+    padding: 2rem 2rem 2rem;
+
+
+}
+
+
+
+.bodyworkheader {
+    color: #5a454e; 
+
+
+
+}
+
+
+.bodyworkitem {
+    background-color: #897a83; 
+
+
+
+}
+
+.bodyworklink {
+    color: #664f59; 
+}
+
+.bodyworklink:hover {
+    color: #4a373f; 
+
+
+}
+
+
+
+.experienceitem {
+    background-color: #3b242f;
+
+
+}
+
+.row {
+    padding: 2rem 2rem 2rem;
+
+
+}
+
+
+
+
+
+.container-fluid {
+    padding: 3% 10%
+
+}
+
+
+h1 {
+    text-align: center;
+    
+
+  font-family: "Grenze Gotisch", serif;
+  font-weight: normal;
+  font-style: normal;
+  font-size:10rem;
+
+}
+
+h2 {
+
+    text-align: center;
+  font-family: "Libertinus Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+
+
+}
+
+
+
+h3 {
+
+    text-align: center;
+  font-family: "Libertinus Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+
+}
+
+h6{
+background-color: #918671;
+
+
+ font-family: "Libertinus Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
